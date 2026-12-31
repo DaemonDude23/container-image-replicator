@@ -1,4 +1,4 @@
-coloredlogs==15.0.1
+coloredlogs==15.0.2
 docker==7.2.0
 mypy_extensions==1.1.0
 PyYAML==6.0.3
